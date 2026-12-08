@@ -89,6 +89,12 @@ scp src/magnetics/connect.py gateway:
 python3 connect.py omega
 ```
 
+## Citing
+
+If you use Magnetics, please cite it as given in [`CITATION.cff`](CITATION.cff)
+(GitHub's "Cite this repository" button). The same citation, plain text or BibTeX,
+can be copied from the **Cite** section of the GUI's gear menu.
+
 ## Development
 
 The Python project is the repo root (a uv project); the React GUI is in `gui/web/`.

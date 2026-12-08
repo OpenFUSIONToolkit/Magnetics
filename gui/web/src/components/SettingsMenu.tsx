@@ -5,9 +5,11 @@
 //   1. store.ts   — add its value + apply*() + set*() (mirror `fontScale`).
 //   2. here       — add one <div className="settings-row"> with its control.
 // No header edits, no new icons.
+// The popover also ends with a "Cite" block (text from lib/citation.ts).
 import { useEffect, useRef, useState } from "react";
 import { useStore, FONT_SCALES, type FontSizeKey } from "../store";
 import ThemeToggle from "./ThemeToggle";
+import { CITATION_BIBTEX, CITATION_TEXT } from "../lib/citation";
 
 const SIZE_PRESETS: { key: FontSizeKey; label: string }[] = [
   { key: "S", label: "S" },
@@ -22,6 +24,15 @@ export default function SettingsMenu() {
 
   const fontScale = useStore((s) => s.fontScale);
   const setFontScale = useStore((s) => s.setFontScale);
+  const [copied, setCopied] = useState<"text" | "bibtex" | null>(null);
+
+  function copy(which: "text" | "bibtex") {
+    const value = which === "text" ? CITATION_TEXT : CITATION_BIBTEX;
+    navigator.clipboard?.writeText(value).then(
+      () => setCopied(which),
+      () => setCopied(null),
+    );
+  }
 
   // Close on outside click / Escape while open.
   useEffect(() => {
@@ -59,7 +70,7 @@ export default function SettingsMenu() {
       </button>
 
       {open && (
-        <div className="settings-menu-popover" role="menu" aria-label="Appearance settings">
+        <div className="settings-menu-popover" role="menu" aria-label="Settings">
           <h4>Appearance</h4>
 
           <div className="settings-row">
@@ -86,6 +97,17 @@ export default function SettingsMenu() {
                 );
               })}
             </div>
+          </div>
+
+          <h4 className="settings-section">Cite</h4>
+          <p className="settings-cite">{CITATION_TEXT}</p>
+          <div className="seg" role="group" aria-label="Copy citation">
+            <button type="button" className="seg-btn" onClick={() => copy("text")}>
+              {copied === "text" ? "Copied" : "Copy"}
+            </button>
+            <button type="button" className="seg-btn" onClick={() => copy("bibtex")}>
+              {copied === "bibtex" ? "Copied" : "Copy BibTeX"}
+            </button>
           </div>
         </div>
       )}

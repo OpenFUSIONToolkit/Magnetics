@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use Magnetics, please cite it as below."
+type: software
+title: "Magnetics: 3D magnetic-sensor analysis of tokamak MHD instabilities"
+version: "0.1.0"
+abstract: "Device-agnostic Python library and GUI for 3D magnetic-sensor analysis of tokamak MHD instabilities: quasi-stationary (locked) modes and rapidly-rotating modes."
+authors:
+  - given-names: Matthew
+    family-names: Pharr
+  - given-names: Daniel
+    family-names: Burgess
+  - given-names: Meg
+    family-names: Fairborn
+  - given-names: Evan
+    family-names: Bursch
+  - given-names: Priyansh
+    family-names: Lunia
+  - given-names: Nikolas
+    family-names: Logan
+  - given-names: Sophia
+    family-names: Guizzo
+  - given-names: Michael
+    family-names: Lu
+  - given-names: Samuel
+    family-names: Freiberger
+  - given-names: O.
+    family-names: Teslia
+  - given-names: Jung Dae
+    family-names: Suh
+repository-code: "https://github.com/OpenFUSIONToolkit/Magnetics"
+keywords:
+  - plasma physics
+  - magnetohydrodynamics
+  - tokamak
+  - magnetic diagnostics
+  - locked modes
