@@ -120,6 +120,11 @@ code, .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
   padding: 5px 0;
 }
 .settings-row .settings-label { color: var(--text-dim); }
+.settings-menu-popover h4.settings-section { margin-top: 10px; }
+.settings-cite {
+  margin: 0 0 8px; max-width: 300px; font-size: 0.846em; line-height: 1.4;
+  color: var(--text); user-select: text;
+}
 
 /* segmented control (reuses the tab colormap-button look) */
 .seg { display: inline-flex; gap: 3px; }
