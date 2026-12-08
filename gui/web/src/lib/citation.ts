@@ -13,6 +13,10 @@ const AUTHORS = [
   "S. Freiberger",
   "O. Teslia",
   "J. D. Suh",
+  "V. Weber",
+  "A. Lachmann",
+  "K. Syed",
+  "J. Chiriboga",
 ];
 const TITLE = "Magnetics: 3D magnetic-sensor analysis of tokamak MHD instabilities";
 const VERSION = "0.1.0";

@@ -27,6 +27,14 @@ authors:
     family-names: Teslia
   - given-names: Jung Dae
     family-names: Suh
+  - given-names: Via
+    family-names: Weber
+  - given-names: Alexandra
+    family-names: Lachmann
+  - given-names: Kamil
+    family-names: Syed
+  - given-names: Javier
+    family-names: Chiriboga
 repository-code: "https://github.com/OpenFUSIONToolkit/Magnetics"
 keywords:
   - plasma physics
